@@ -1,6 +1,6 @@
 # Leah Launcher
 
-Playtest FIGMENT, a three against three hero shooter.
+Playtest my games. Right now that is FIGMENT, a three against three hero shooter. More will show up in the launcher.
 
 **[Download for Windows](https://github.com/Jaidy05/leah-launcher/releases/latest/download/LeahLauncher.exe)**
 
